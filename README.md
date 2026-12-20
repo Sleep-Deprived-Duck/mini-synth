@@ -22,3 +22,9 @@ Keyboard inputs with 7 touch keys
 All reprogrammable to preference
 
 Planned for use with a simple DAWS as an input device 
+
+
+
+
+schematic:
+<img width="1153" height="795" alt="image" src="https://github.com/user-attachments/assets/296ee915-8c72-4043-bafb-a2d7f9824a51" />
