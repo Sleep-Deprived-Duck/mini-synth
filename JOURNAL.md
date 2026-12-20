@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 2 | 16.5h | 4 |
+| Week 3 | Tier 1 | 16.5h | 4 |
 
 ## Contents
 
@@ -85,6 +85,7 @@ Redid the matching screw holes on the PCB and case after measuring them against 
 Previous: ![image](https://halflife.hackclub-assets.com/sessions/jFcqnyfCgFHMycfuvGRyaq1Je6KCKoY0/a15425116dc338d1d517c9ca0b3a57becf28b4523af20be044855c87119c7f46.png)
 
 New: ![image](https://halflife.hackclub-assets.com/sessions/jFcqnyfCgFHMycfuvGRyaq1Je6KCKoY0/139a9483cfec966669bc89b8f8ebb61ff60412a9817ba6ada548c581318e1f7f.png)
+
 
 Went through a handful of iterations of the initial case sketch:
 
